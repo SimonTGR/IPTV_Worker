@@ -114,9 +114,9 @@ CCTV-17,http://121.9.14.195:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&
 # =================================================================
 
 # --- 翡翠台 ---
-翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=0&authid=0
 翡翠台,http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
-翡翠台,https://cdn6.cc.cd/163189/fct
+翡翠台,http://120.196.235.42:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=0&authid=0
 
 # --- TVB Plus ---
 TVB Plus,http://167.88.62.43:64012/0.ts
