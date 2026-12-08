@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-03 19:52:02,http://221.226.51.220:50081/newlive/live/hls/1/live.m3u8
+2026-12-08 09:17:18,http://221.226.51.220:50081/newlive/live/hls/1/live.m3u8
 
 
 📺央视频道,#genre#
@@ -39,8 +39,8 @@ CCTV-17 农业农村,http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txipt
 CCTV-17 农业农村,http://121.9.14.195:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 
 🌊港·澳·台,#genre#
-翡翠台,http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
-翡翠台,http://120.196.235.42:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+翡翠台,http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+翡翠台,http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=0&authid=0
 TVB Plus,http://167.88.62.43:64012/0.ts
 TVB Plus,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
